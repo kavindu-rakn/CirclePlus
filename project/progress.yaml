@@ -191,7 +191,7 @@
           "id": "p0-07",
           "title": "Initial design tokens with evidence confidence",
           "kind": "research",
-          "status": "learning_gate",
+          "status": "ready_to_merge",
           "dependencies": [
             "p0-03"
           ],
